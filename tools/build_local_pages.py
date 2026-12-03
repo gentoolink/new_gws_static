@@ -140,6 +140,7 @@ SHELL = """<!DOCTYPE html>
       <span class="nav-links">
         <a href="services.html">Services</a>
         <a href="services.html#web-design">Web Design</a>
+        <a href="animated-video-ads.html">Video Ads</a>
         <a href="templates.html">Examples</a>
         <a href="about.html">About</a>
         <a href="blog.html">Blog</a>

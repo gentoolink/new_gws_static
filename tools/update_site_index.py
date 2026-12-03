@@ -36,6 +36,7 @@ MECHANICAL = re.compile(
     r'[Bb]otpress|bpcontent\.cloud|email-fab|Email Ken|ken-profile-240\.|'
     r'fa-envelope" aria-hidden|'
     r'contact-fab|fab-text|fab-email|Text or email Ken|'
+    r'animated-video-ads\.html">Video Ads|'
     r'^</?(div|span|a|picture)>$|^$'
 )
 
@@ -79,6 +80,7 @@ def lastmod_for(path):
 EXISTING = [
     ("", "weekly", "1.0"),
     ("ai-visibility-audit.html", "monthly", "0.9"),
+    ("animated-video-ads.html", "monthly", "0.8"),
     ("services.html", "monthly", "0.9"),
     ("contact.html", "monthly", "0.8"),
     ("about.html", "monthly", "0.7"),
