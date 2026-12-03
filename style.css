@@ -2854,3 +2854,18 @@ section[id] { scroll-margin-top: 84px; }
 @media (prefers-reduced-motion: reduce) {
   .nav-badge { animation: none; }
 }
+
+/* Phones: the rest of the menu is hidden, but Video Ads stays in the bar */
+@media (max-width: 768px) {
+  .nav-links { display: flex; }
+  .nav-links a:not(.nav-hot) { display: none; }
+  .nav-links a.nav-hot { font-size: 13px; white-space: nowrap; }
+}
+
+/* Small phones: drop the "Gentoolink" wordmark beside the logo so the bar
+   still fits logo + Video Ads + Get a Quote on one line */
+@media (max-width: 480px) {
+  .nav-logo > span { display: none; }
+  .nav-inner { gap: 10px; }
+  .nav-badge { font-size: 9px; padding: 3px 5px; }
+}
